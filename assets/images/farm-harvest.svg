@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-labelledby="title">
+  <title id="title">Fresh harvest basket</title>
+  <rect width="700" height="875" fill="#f4f8fd"/>
+  <path d="M0 520 C170 405 310 510 470 430 C560 385 630 400 700 360 L700 875 L0 875 Z" fill="#0f4aa8"/>
+  <ellipse cx="350" cy="500" rx="235" ry="88" fill="#d6a028"/>
+  <path d="M150 500 L220 730 C260 792 450 792 492 730 L550 500 Z" fill="#8d5a23"/>
+  <path d="M185 555 H515 M210 635 H490" stroke="#f0c36a" stroke-width="18" stroke-linecap="round"/>
+  <g>
+    <circle cx="260" cy="420" r="54" fill="#2e7d32"/>
+    <circle cx="345" cy="390" r="62" fill="#7abf45"/>
+    <circle cx="440" cy="422" r="58" fill="#2e7d32"/>
+    <path d="M342 328 C365 285 420 268 468 290 C438 340 395 356 342 328" fill="#0a2d68"/>
+  </g>
+</svg>

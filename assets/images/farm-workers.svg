@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-labelledby="title">
+  <title id="title">Farm workers</title>
+  <rect width="700" height="875" fill="#f7fbff"/>
+  <path d="M0 410 C150 315 280 400 430 340 C550 292 620 315 700 285 L700 875 L0 875 Z" fill="#0f4aa8"/>
+  <path d="M0 500 C150 400 295 485 460 420 C570 375 630 390 700 355 L700 875 L0 875 Z" fill="#2e7d32"/>
+  <g fill="none" stroke="#dbeafe" stroke-width="12" stroke-linecap="round" opacity=".85">
+    <path d="M-30 815 C150 650 315 565 560 515"/>
+    <path d="M145 890 C250 690 415 575 690 505"/>
+  </g>
+  <g>
+    <circle cx="260" cy="330" r="42" fill="#d6a028"/>
+    <path d="M198 400 C220 368 300 368 324 400 L350 565 H174 Z" fill="#061a40"/>
+    <path d="M190 315 H330" stroke="#0f4aa8" stroke-width="20" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle cx="468" cy="365" r="38" fill="#d6a028"/>
+    <path d="M410 430 C430 398 505 398 526 430 L552 585 H386 Z" fill="#0a2d68"/>
+    <path d="M400 350 H538" stroke="#2e7d32" stroke-width="20" stroke-linecap="round"/>
+  </g>
+</svg>

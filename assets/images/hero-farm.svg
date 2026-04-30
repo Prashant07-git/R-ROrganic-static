@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Organic farm field</title>
+  <desc id="desc">A blue and green farm landscape with fields, trees, and sunrise.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#77b7ff"/>
+      <stop offset="0.55" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#f7fbff"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f4aa8"/>
+      <stop offset="0.45" stop-color="#2e7d32"/>
+      <stop offset="1" stop-color="#82b366"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1180" cy="190" r="96" fill="#f7c948" opacity=".92"/>
+  <path d="M0 450 C240 350 410 510 650 410 C900 300 1080 420 1320 330 C1430 288 1520 286 1600 310 L1600 1000 L0 1000 Z" fill="#0a2d68" opacity=".9"/>
+  <path d="M0 540 C230 455 380 595 625 520 C860 448 1020 560 1260 470 C1415 412 1520 430 1600 458 L1600 1000 L0 1000 Z" fill="url(#field)"/>
+  <g opacity=".95">
+    <path d="M-40 970 C260 750 470 650 760 560 C1020 480 1290 452 1660 400" fill="none" stroke="#dbeafe" stroke-width="18"/>
+    <path d="M-80 1070 C255 780 488 682 805 590 C1080 510 1320 488 1660 455" fill="none" stroke="#dbeafe" stroke-width="12" opacity=".72"/>
+    <path d="M-80 880 C260 720 470 635 790 552 C1100 472 1320 450 1660 420" fill="none" stroke="#061a40" stroke-width="8" opacity=".28"/>
+  </g>
+  <g fill="#143f25" opacity=".92">
+    <path d="M170 468 l34-96 34 96z"/>
+    <rect x="198" y="452" width="14" height="72"/>
+    <path d="M300 442 l42-120 44 120z"/>
+    <rect x="336" y="422" width="14" height="88"/>
+    <path d="M1370 360 l46-130 48 130z"/>
+    <rect x="1411" y="338" width="16" height="100"/>
+  </g>
+</svg>

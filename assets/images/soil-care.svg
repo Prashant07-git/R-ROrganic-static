@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title">
+  <title id="title">Healthy soil care</title>
+  <rect width="900" height="560" fill="#eaf2ff"/>
+  <path d="M0 390 C170 330 300 450 470 370 C630 295 735 345 900 282 L900 560 L0 560 Z" fill="#0f4aa8"/>
+  <path d="M0 455 C220 345 390 465 588 382 C720 326 805 350 900 312 L900 560 L0 560 Z" fill="#2e7d32"/>
+  <g fill="#d6a028">
+    <circle cx="190" cy="260" r="28"/>
+    <circle cx="250" cy="292" r="16"/>
+    <circle cx="312" cy="252" r="22"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="12" opacity=".8">
+    <path d="M125 470 C250 412 370 410 500 456"/>
+    <path d="M230 514 C360 448 510 430 670 474"/>
+  </g>
+  <g fill="#0a2d68">
+    <path d="M470 240 C486 185 540 150 598 160 C578 218 530 250 470 240"/>
+    <path d="M450 242 C432 188 382 152 322 160 C346 220 390 252 450 242"/>
+    <rect x="443" y="238" width="22" height="122" rx="10"/>
+  </g>
+</svg>

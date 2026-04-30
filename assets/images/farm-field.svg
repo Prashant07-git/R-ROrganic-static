@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-labelledby="title">
+  <title id="title">Organic field</title>
+  <rect width="700" height="875" fill="#b9dcff"/>
+  <circle cx="520" cy="140" r="70" fill="#f7c948"/>
+  <path d="M0 330 C150 260 270 330 390 280 C520 225 610 260 700 235 L700 875 L0 875 Z" fill="#0a2d68"/>
+  <path d="M0 430 C160 310 300 410 470 335 C560 295 630 315 700 285 L700 875 L0 875 Z" fill="#2e7d32"/>
+  <g fill="none" stroke="#dbeafe" stroke-width="12" opacity=".85">
+    <path d="M-60 875 C160 650 330 520 700 382"/>
+    <path d="M110 900 C250 665 415 515 745 365"/>
+    <path d="M330 905 C430 660 535 500 780 340"/>
+  </g>
+</svg>
